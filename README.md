@@ -86,7 +86,12 @@ or a manufacturing-validated design.
 
 ## Author
 
-**Pradnya Yuvraj Kapse**
-Second-Year B.Tech Student
-Automation and Robotics Engineering
-Army Institute of Technology, Pune
+
+## Author
+
+**Pradnya Yuvraj Kapse**  
+Second-Year B.Tech Student  
+Automation and Robotics Engineering  
+Army Institute of Technology, Pune  
+
+[GitHub Profile](https://github.com/kapsepradnya02-cell)
