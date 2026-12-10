@@ -1,0 +1,11 @@
+# SolidWorks temporary files
+~$*
+*.tmp
+*.bak
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
